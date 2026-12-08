@@ -39,6 +39,9 @@ const DATA_ROOT = "https://raw.githubusercontent.com/saratha261284/GN-ADMIN-DATA
 | `adm2_pcode_<LKxx>.geojson` (25 files) | Admin 4 (GN by District) | 14,043 | Full (6 decimals) |
 | `gn-by-ds/adm3_pcode_<LKxxxx>.geojson` (339 files) | Admin 4 (GN by DS) | 14,043 | Full (6 decimals) |
 
+### Detailed Migration & `v1` vs `v2` Documentation
+For the full step-by-step build methodology, exact `v1` vs `v2` size/area/schema comparison tables, coastal/lagoon change breakdown, and all technical matters to note, see **[`V2_MIGRATION_README.md`](./V2_MIGRATION_README.md)**.
+
 ### HDX Metadata Caveats
 The upstream HDX COD-AB dataset contains two known Admin 4 naming caveats that are preserved verbatim in `v2` (and should be handled via `Name_Overrides` where needed):
 1. **Conflicting Sinhala Variants for Identical English Names:** **530 Admin 4 features** share identical English names (`adm4_name`) with multiple conflicting Sinhala (`adm4_name1`) variants (tracked in `Admin4_EN_SI_Conflicts.xlsx`).
